@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, viewport-fit=cover">
+    <title>RABI3 PROF12 | NexuS Core</title>
+    <!-- Font Awesome 6 (أيقونات حصرية) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            user-select: none; /* منع تحديد النص أثناء التصفح */
+        }
+
+        body {
+            min-height: 100vh;
+            background: radial-gradient(circle at 30% 10%, #0a0f1f, #03060c);
+            font-family: 'Segoe UI', 'Poppins', 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* خلفية متحركة خيالية (موجات ضوئية + دوائر) */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: 
+                radial-gradient(circle at 20% 40%, rgba(0, 255, 255, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(255, 0, 255, 0.08) 0%, transparent 50%),
+                repeating-linear-gradient(45deg, rgba(0,255,100,0.02) 0px, rgba(0,255,100,0.02) 2px, transparent 2px, transparent 8px);
+            pointer-events: none;
+            z-index: 0;
+            animation: slowShift 22s infinite alternate;
+        }
+
+        @keyframes slowShift {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 100% 100%; }
+        }
+
+        /* الحاوية المركزية الثابتة (تمنع الزوم والتشويه) */
+        .cyber-core {
+            max-width: 1350px;
+            width: 100%;
+            background: rgba(8, 12, 18, 0.65);
+            backdrop-filter: blur(14px);
+            border-radius: 64px;
+            border: 1px solid rgba(0, 230, 250, 0.5);
+            box-shadow: 0 30px 45px rgba(0,0,0,0.6), 0 0 28px rgba(0, 230, 200, 0.3);
+            overflow: hidden;
+            position: relative;
+            z-index: 2;
+            transition: all 0.3s ease;
+            transform: scale(1);
+        }
+
+        /* الهيدر العصري */
+        .neon-header {
+            background: #03070fcc;
+            padding: 1.2rem 2rem;
+            border-bottom: 2px solid cyan;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            backdrop-filter: blur(4px);
+        }
+
+        .profile-area {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .avatar-frame {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, cyan, magenta);
+            padding: 3px;
+            animation: glint 2.5s infinite;
+        }
+
+        .avatar-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            background: #111;
+        }
+
+        @keyframes glint {
+            0% { box-shadow: 0 0 0 0 rgba(0,255,255,0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(0,255,200,0); }
+            100% { box-shadow: 0 0 0 0 rgba(0,255,200,0); }
+        }
+
+        .name-glow {
+            font-size: 1.9rem;
+            font-weight: 800;
+            background: linear-gradient(120deg, #e0ffc0, #55ffaa);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 4px cyan;
+            letter-spacing: 2px;
+        }
+
+        /* أزرار السوشل ميديا بأيقونات فقط */
+        .icon-links {
+            display: flex;
+            gap: 25px;
+        }
+        .social-icon {
+            font-size: 2rem;
+            color: #ddd;
+            transition: 0.2s;
+            display: inline-block;
+            text-decoration: none;
+        }
+        .social-icon:hover {
+            transform: translateY(-5px) scale(1.1);
+            filter: drop-shadow(0 0 6px cyan);
+        }
+        .fa-facebook { color: #1877f2; }
+        .fa-instagram { color: #e4405f; }
+
+        /* تخطيط الصفحة */
+        .flex-sections {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 28px;
+            padding: 2rem 2rem 2rem;
+        }
+
+        .glass-panel {
+            flex: 1.2;
+            background: rgba(0, 0, 0, 0.45);
+            backdrop-filter: blur(8px);
+            border-radius: 38px;
+            padding: 1.8rem;
+            border: 0.5px solid rgba(0, 255, 210, 0.4);
+            transition: all 0.3s;
+            animation: fadeSlideUp 0.8s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        }
+
+        .glass-panel:hover {
+            border-color: cyan;
+            box-shadow: 0 0 18px rgba(0,255,200,0.2);
+        }
+
+        .request-area {
+            flex: 1.8;
+            background: rgba(0, 0, 0, 0.45);
+            backdrop-filter: blur(8px);
+            border-radius: 38px;
+            padding: 1.8rem;
+            border: 0.5px solid rgba(255, 80, 200, 0.5);
+            animation: fadeSlideUp 0.9s ease-out;
+        }
+
+        @keyframes fadeSlideUp {
+            from { opacity: 0; transform: translateY(28px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-title {
+            font-size: 1.7rem;
+            margin-bottom: 1.3rem;
+            border-left: 5px solid #00ffff;
+            padding-left: 1rem;
+            background: linear-gradient(145deg, #bbffbb, #aaffdd);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .service-badge {
+            background: #0a101a;
+            border-radius: 24px;
+            padding: 12px 18px;
+            margin: 18px 0;
+            font-family: monospace;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-left: 2px solid cyan;
+        }
+
+        /* نموذج راقي */
+        .input-line {
+            width: 100%;
+            background: #10161e;
+            border: none;
+            border-bottom: 2px solid #2c6b3f;
+            padding: 14px;
+            margin-bottom: 20px;
+            color: #eef5ff;
+            font-size: 1rem;
+            border-radius: 18px;
+            outline: none;
+            transition: all 0.2s;
+        }
+        .input-line:focus {
+            border-bottom-color: cyan;
+            background: #16212b;
+            box-shadow: 0 0 8px cyan;
+        }
+
+        .awesome-btn {
+            background: linear-gradient(95deg, #0f2a2f, #021a1f);
+            border: 1px solid #00d4ff;
+            color: #efefff;
+            padding: 14px 20px;
+            width: 100%;
+            font-weight: bold;
+            border-radius: 44px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 1.15rem;
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .awesome-btn:hover {
+            background: #124f5a;
+            border-color: white;
+            box-shadow: 0 0 14px cyan;
+            letter-spacing: 0.5px;
+        }
+
+        /* منع التمرير الأفقي مهما حدث */
+        body, .cyber-core {
+            overflow-x: hidden;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem 1rem 1.5rem;
+            font-size: 0.7rem;
+            color: #6c8f8c;
+        }
+
+        @media (max-width: 780px) {
+            .flex-sections {
+                flex-direction: column;
+            }
+            .name-glow { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="cyber-core">
+    <div class="neon-header">
+        <div class="profile-area">
+            <div class="avatar-frame">
+                <!-- صورتك يجب ان تكون 9.jpg في نفس مجلد الموقع -->
+                <img src="9.jpg" alt="avatar" onerror="this.src='https://placehold.co/80x80?text=⚡'">
+            </div>
+            <div class="name-glow">RABI3 PROF12</div>
+        </div>
+        <div class="icon-links">
+            <a href="https://www.facebook.com/HACR97" target="_blank" class="social-icon"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/real_rabi31" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+
+    <div class="flex-sections">
+        <!-- العمود الأيسر: معلومات احترافية + أيقونات متحركة -->
+        <div class="glass-panel">
+            <div class="section-title"><i class="fas fa-user-secret"></i> VIP ACCESS</div>
+            <div class="service-badge">
+                <i class="fas fa-shield-alt" style="font-size: 1.8rem; color: cyan;"></i>
+                <span>🔒 حماية متقدمة</span>
+            </div>
+            <div class="service-badge">
+                <i class="fas fa-bolt" style="font-size: 1.8rem; color: gold;"></i>
+                <span>⚡ استجابة فورية</span>
+            </div>
+            <div class="service-badge">
+                <i class="fas fa-globe" style="font-size: 1.8rem; color: #22ffaa;"></i>
+                <span>🌍 خدمات عالمية (محاكاة)</span>
+            </div>
+            <div style="margin-top: 25px; font-style: italic; text-align: center; padding: 8px; border: 0.5px dashed cyan;">
+                📡 البوابة الرقمية المتكاملة
+            </div>
+        </div>
+
+        <!-- العمود الأيمن: نموذج يرسل للماسنجر حقيقي -->
+        <div class="request-area">
+            <div class="section-title"><i class="fas fa-paper-plane"></i> طلب سريع</div>
+            <p style="margin-bottom: 1rem;">مراسلة فورية عبر فيسبوك ماسنجر</p>
+            <form id="magicForm">
+                <input type="text" id="fullName" class="input-line" placeholder="الاسم الكامل" required>
+                <input type="email" id="emailBox" class="input-line" placeholder="بريدك الإلكتروني (اختياري)">
+                <textarea id="requestDetails" class="input-line" rows="3" placeholder="تفاصيل الطلب ..." required></textarea>
+                <button type="submit" class="awesome-btn"><i class="fab fa-facebook-messenger"></i> إرسال عبر ماسنجر</button>
+            </form>
+            <div style="text-align: center; margin-top: 1rem;">
+                <span style="color: #7ac8ff;">📩 يتم فتح محادثة مع RABI3 PROF12</span>
+            </div>
+        </div>
+    </div>
+    <footer>
+        🔷 RABI3 PROF12 | Cyber Command 🔷
+    </footer>
+</div>
+
+<script>
+    (function() {
+        const FB_USERNAME = "HACR97";
+        const messengerLink = `https://m.me/${FB_USERNAME}`;
+        const form = document.getElementById('magicForm');
+        const nameField = document.getElementById('fullName');
+        const emailField = document.getElementById('emailBox');
+        const msgField = document.getElementById('requestDetails');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = nameField.value.trim();
+            const email = emailField.value.trim();
+            const msg = msgField.value.trim();
+
+            if (!name || !msg) {
+                alert("الرجاء كتابة الاسم و الطلب.");
+                return;
+            }
+
+            let finalText = `━━━━━━━ الطلب ━━━━━━━\n👤 المستخدم: ${name}\n`;
+            if(email) finalText += `📧 البريد: ${email}\n`;
+            finalText += `📋 المحتوى: ${msg}\n━━━━━━━━━━━━━━━━━━━━━`;
+
+            const encoded = encodeURIComponent(finalText);
+            window.open(`${messengerLink}?text=${encoded}`, '_blank');
+        });
+    })();
+</script>
+</body>
+</html>
