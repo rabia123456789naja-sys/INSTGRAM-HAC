@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, viewport-fit=cover">
-    <title>RABI3 PROF12 | الإمبراطورية السيبرانية</title>
-    <!-- Font Awesome 6 -->
+    <title>RABI3 PROF12 | البوطة السيبرانية</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <!-- خطوط واضحة جداً -->
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         * {
@@ -15,7 +13,6 @@
             box-sizing: border-box;
             user-select: none;
         }
-
         body {
             min-height: 100vh;
             background: radial-gradient(circle at 30% 10%, #0a0f1f, #01040a);
@@ -26,27 +23,21 @@
             padding: 2rem;
             overflow-x: hidden;
         }
-
-        /* خلفية متحركة خيالية */
         body::before {
             content: "";
             position: fixed;
             top: 0; left: 0; width: 100%; height: 100%;
-            background: 
-                radial-gradient(circle at 20% 40%, rgba(0, 255, 255, 0.05) 0%, transparent 40%),
-                radial-gradient(circle at 80% 70%, rgba(255, 0, 200, 0.05) 0%, transparent 50%),
-                repeating-linear-gradient(45deg, rgba(0,255,100,0.02) 0px, rgba(0,255,100,0.02) 2px, transparent 2px, transparent 8px);
+            background: radial-gradient(circle at 20% 40%, rgba(0, 255, 255, 0.05) 0%, transparent 40%),
+                        radial-gradient(circle at 80% 70%, rgba(255, 0, 200, 0.05) 0%, transparent 50%),
+                        repeating-linear-gradient(45deg, rgba(0,255,100,0.02) 0px, rgba(0,255,100,0.02) 2px, transparent 2px, transparent 8px);
             pointer-events: none;
             z-index: 0;
             animation: slowShift 25s infinite alternate;
         }
-
         @keyframes slowShift {
             0% { background-position: 0% 0%; }
             100% { background-position: 100% 100%; }
         }
-
-        /* الحاوية الرئيسية ثابتة */
         .cyber-core {
             max-width: 1450px;
             width: 100%;
@@ -59,8 +50,6 @@
             position: relative;
             z-index: 2;
         }
-
-        /* الهيدر */
         .neon-header {
             background: #03070fd9;
             padding: 1.2rem 2rem;
@@ -72,14 +61,12 @@
             gap: 15px;
             backdrop-filter: blur(4px);
         }
-
         .profile-area {
             display: flex;
             align-items: center;
             gap: 20px;
             flex-wrap: wrap;
         }
-
         .avatar-frame {
             width: 75px;
             height: 75px;
@@ -88,7 +75,6 @@
             padding: 3px;
             animation: glint 2.5s infinite;
         }
-
         .avatar-frame img {
             width: 100%;
             height: 100%;
@@ -96,13 +82,11 @@
             border-radius: 50%;
             background: #111;
         }
-
         @keyframes glint {
             0% { box-shadow: 0 0 0 0 rgba(0,255,255,0.5); }
             70% { box-shadow: 0 0 0 12px rgba(0,255,200,0); }
             100% { box-shadow: 0 0 0 0 rgba(0,255,200,0); }
         }
-
         .name-glow {
             font-size: 2rem;
             font-weight: 900;
@@ -113,8 +97,6 @@
             text-shadow: 0 0 6px cyan;
             letter-spacing: 2px;
         }
-
-        /* أيقونات التواصل */
         .icon-links {
             display: flex;
             gap: 25px;
@@ -130,15 +112,12 @@
         }
         .fa-facebook { color: #1877f2; }
         .fa-instagram { color: #e4405f; }
-
-        /* تخطيط الصفحة */
         .flex-sections {
             display: flex;
             flex-wrap: wrap;
             gap: 30px;
             padding: 2rem 2rem 2rem;
         }
-
         .glass-panel {
             flex: 1.4;
             background: rgba(0, 0, 0, 0.5);
@@ -149,7 +128,6 @@
             transition: all 0.3s;
             animation: fadeSlideUp 0.8s cubic-bezier(0.2, 0.9, 0.4, 1.1);
         }
-
         .request-area {
             flex: 1.6;
             background: rgba(0, 0, 0, 0.5);
@@ -159,13 +137,10 @@
             border: 0.5px solid rgba(255, 80, 200, 0.5);
             animation: fadeSlideUp 0.9s ease-out;
         }
-
         @keyframes fadeSlideUp {
             from { opacity: 0; transform: translateY(30px); }
             to { opacity: 1; transform: translateY(0); }
         }
-
-        /* عنوان القسم */
         .section-title {
             font-size: 2rem;
             margin-bottom: 1.5rem;
@@ -178,8 +153,6 @@
             font-weight: 900;
             letter-spacing: 0.5px;
         }
-
-        /* الخدمة الواحدة – تحسين وضوح الخط */
         .service-entry {
             background: #0a101ccc;
             border-radius: 30px;
@@ -218,8 +191,6 @@
             line-height: 1.5;
             font-weight: 500;
         }
-
-        /* نموذج الطلب */
         .input-line {
             width: 100%;
             background: #10161e;
@@ -239,7 +210,6 @@
             background: #16212b;
             box-shadow: 0 0 8px cyan;
         }
-
         .awesome-btn {
             background: linear-gradient(95deg, #0f2a2f, #021a1f);
             border: 1px solid #00d4ff;
@@ -256,13 +226,11 @@
             gap: 16px;
             font-family: 'Cairo', sans-serif;
         }
-
         .awesome-btn:hover {
             background: #124f5a;
             border-color: white;
             box-shadow: 0 0 14px cyan;
         }
-
         .download-btn {
             background: linear-gradient(95deg, #1e3a2f, #0a2a1a);
             border: 1px solid #76ff76;
@@ -274,19 +242,16 @@
             border-color: #ccffcc;
             box-shadow: 0 0 14px #b5ffb5;
         }
-
         footer {
             text-align: center;
             padding: 1rem 1rem 2rem;
             font-size: 0.85rem;
             color: #8aa5a0;
         }
-
         hr {
             border-color: #2f6b4a;
             margin: 1.5rem 0;
         }
-
         @media (max-width: 850px) {
             .flex-sections { flex-direction: column; }
             .name-glow { font-size: 1.5rem; }
@@ -311,7 +276,7 @@
     </div>
 
     <div class="flex-sections">
-        <!-- القسم الأيسر: شرح طويل جداً (أكثر من 20 خدمة) -->
+        <!-- القسم الأيسر: شرح طويل جداً (22 خدمة) -->
         <div class="glass-panel">
             <div class="section-title"><i class="fas fa-cogs"></i> ماذا يقدم الموقع؟</div>
             
@@ -362,7 +327,229 @@
     </footer>
 </div>
 
+<!-- ==================== بوت Google Gemini الذكي (مفاتيح جديدة) ==================== -->
+<style>
+    .gemini-btn {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        width: 65px;
+        height: 65px;
+        background: linear-gradient(145deg, #0a2a3a, #001a2a);
+        border-radius: 50%;
+        border: 2px solid #00eaff;
+        box-shadow: 0 0 15px #00eaff;
+        cursor: pointer;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: 0.3s;
+    }
+    .gemini-btn:hover {
+        transform: scale(1.08);
+        box-shadow: 0 0 25px #00eaff;
+    }
+    .gemini-btn i {
+        font-size: 2rem;
+        color: white;
+    }
+    .gemini-chat {
+        position: fixed;
+        bottom: 110px;
+        right: 25px;
+        width: 370px;
+        height: 520px;
+        background: rgba(10, 20, 30, 0.96);
+        backdrop-filter: blur(20px);
+        border-radius: 28px;
+        border: 1px solid #00eaff;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+        z-index: 10000;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        font-family: 'Cairo', monospace;
+    }
+    .gemini-chat .chat-header {
+        background: #0a1a2a;
+        padding: 12px 18px;
+        border-bottom: 1px solid #00eaff;
+        display: flex;
+        justify-content: space-between;
+        color: #ccffff;
+        font-weight: bold;
+    }
+    .gemini-chat .chat-header i {
+        cursor: pointer;
+    }
+    .gemini-chat .chat-messages {
+        flex: 1;
+        padding: 12px;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .gemini-chat .message {
+        max-width: 85%;
+        padding: 9px 14px;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        line-height: 1.45;
+    }
+    .gemini-chat .user-msg {
+        background: #0f2a3a;
+        align-self: flex-end;
+        border-bottom-right-radius: 5px;
+        color: #eafff0;
+    }
+    .gemini-chat .bot-msg {
+        background: #16212b;
+        align-self: flex-start;
+        border-bottom-left-radius: 5px;
+        color: #d4ffd4;
+        border-left: 3px solid #00eaff;
+    }
+    .gemini-chat .chat-input {
+        display: flex;
+        border-top: 1px solid #2e6b5a;
+        background: #030c15;
+    }
+    .gemini-chat .chat-input input {
+        flex: 1;
+        background: transparent;
+        border: none;
+        padding: 14px;
+        color: white;
+        outline: none;
+    }
+    .gemini-chat .chat-input button {
+        background: #0f2e3a;
+        border: none;
+        color: #00eaff;
+        padding: 0 20px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    .hidden {
+        display: none;
+    }
+    .typing {
+        opacity: 0.7;
+        font-style: italic;
+    }
+</style>
+
+<div id="geminiBtn" class="gemini-btn">
+    <i class="fas fa-robot"></i>
+</div>
+
+<div id="geminiChat" class="gemini-chat hidden">
+    <div class="chat-header">
+        <span>🧠 Google Gemini | مساعد ذكي فائق</span>
+        <i class="fas fa-times" id="closeGeminiChat"></i>
+    </div>
+    <div class="chat-messages" id="geminiMessages">
+        <div class="message bot-msg">✨ مرحباً! أنا Gemini، ذكاء اصطناعي من Google. اسألني أي شيء. 😎</div>
+    </div>
+    <div class="chat-input">
+        <input type="text" id="geminiInput" placeholder="اكتب سؤالك...">
+        <button id="geminiSend">إرسال</button>
+    </div>
+</div>
+
 <script>
+    (function() {
+        // ---------- مفتاح Google Gemini API (الذي قدمته) ----------
+        const API_KEY = 'AIzaSyDDapUE7B0ddShSQIXZMtvA5yRykVqiDoI';
+        const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`;
+
+        // عناصر الواجهة
+        const btn = document.getElementById('geminiBtn');
+        const chatWin = document.getElementById('geminiChat');
+        const closeBtn = document.getElementById('closeGeminiChat');
+        const inputEl = document.getElementById('geminiInput');
+        const sendBtn = document.getElementById('geminiSend');
+        const messagesDiv = document.getElementById('geminiMessages');
+
+        btn.addEventListener('click', () => chatWin.classList.remove('hidden'));
+        closeBtn.addEventListener('click', () => chatWin.classList.add('hidden'));
+
+        function addMessage(text, isUser = true) {
+            const msgDiv = document.createElement('div');
+            msgDiv.className = 'message ' + (isUser ? 'user-msg' : 'bot-msg');
+            msgDiv.textContent = text;
+            messagesDiv.appendChild(msgDiv);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+
+        let loadingDiv = null;
+        function showLoading() {
+            if (loadingDiv) return;
+            loadingDiv = document.createElement('div');
+            loadingDiv.className = 'message bot-msg typing';
+            loadingDiv.textContent = '✍️ جاري التفكير...';
+            messagesDiv.appendChild(loadingDiv);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+        function hideLoading() {
+            if (loadingDiv && loadingDiv.parentNode) {
+                loadingDiv.parentNode.removeChild(loadingDiv);
+                loadingDiv = null;
+            }
+        }
+
+        async function getGeminiReply(userMessage) {
+            const payload = {
+                contents: [{
+                    parts: [{ text: userMessage }]
+                }]
+            };
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const data = await response.json();
+                if (response.ok && data.candidates && data.candidates.length > 0) {
+                    const text = data.candidates[0].content.parts[0].text;
+                    return text;
+                } else {
+                    console.error('API Error:', data);
+                    let errorMsg = 'عذراً، حدث خطأ في جوجل جيميني. ';
+                    if (data.error && data.error.message) {
+                        errorMsg += ` (${data.error.message})`;
+                    }
+                    return errorMsg;
+                }
+            } catch (err) {
+                console.error('Network Error:', err);
+                return 'حدث خطأ في الاتصال. تأكد من اتصالك بالإنترنت.';
+            }
+        }
+
+        async function sendMessage() {
+            const userMsg = inputEl.value.trim();
+            if (userMsg === '') return;
+            addMessage(userMsg, true);
+            inputEl.value = '';
+            showLoading();
+            const botReply = await getGeminiReply(userMsg);
+            hideLoading();
+            addMessage(botReply, false);
+        }
+
+        sendBtn.addEventListener('click', sendMessage);
+        inputEl.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') sendMessage();
+        });
+    })();
+</script>
+
+<script>
+    // نموذج التواصل مع فيسبوك ماسنجر (الموجود مسبقاً)
     (function() {
         const FB_USERNAME = "HACR97";
         const messengerLink = `https://m.me/${FB_USERNAME}`;
@@ -371,24 +558,23 @@
         const emailField = document.getElementById('emailBox');
         const msgField = document.getElementById('requestDetails');
 
-        form.addEventListener('submit', (e) => {
-            e.preventDefault();
-            const name = nameField.value.trim();
-            const email = emailField.value.trim();
-            const msg = msgField.value.trim();
-
-            if (!name || !msg) {
-                alert("الرجاء إدخال الاسم والطلب.");
-                return;
-            }
-
-            let finalText = `━━━━━━━ طلب جديد ━━━━━━━\n👤 المستخدم: ${name}\n`;
-            if(email) finalText += `📧 البريد: ${email}\n`;
-            finalText += `📋 المحتوى: ${msg}\n━━━━━━━━━━━━━━━━━━━━━`;
-
-            const encoded = encodeURIComponent(finalText);
-            window.open(`${messengerLink}?text=${encoded}`, '_blank');
-        });
+        if (form) {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name = nameField.value.trim();
+                const email = emailField.value.trim();
+                const msg = msgField.value.trim();
+                if (!name || !msg) {
+                    alert("الرجاء إدخال الاسم والطلب.");
+                    return;
+                }
+                let finalText = `━━━━━━━ طلب جديد ━━━━━━━\n👤 المستخدم: ${name}\n`;
+                if(email) finalText += `📧 البريد: ${email}\n`;
+                finalText += `📋 المحتوى: ${msg}\n━━━━━━━━━━━━━━━━━━━━━`;
+                const encoded = encodeURIComponent(finalText);
+                window.open(`${messengerLink}?text=${encoded}`, '_blank');
+            });
+        }
     })();
 </script>
 </body>
