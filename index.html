@@ -3,41 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, viewport-fit=cover">
-    <title>RABI3 PROF12 | NexuS Core</title>
-    <!-- Font Awesome 6 (أيقونات حصرية) -->
+    <title>RABI3 PROF12 | الإمبراطورية السيبرانية</title>
+    <!-- Font Awesome 6 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- خطوط واضحة جداً -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            user-select: none; /* منع تحديد النص أثناء التصفح */
+            user-select: none;
         }
 
         body {
             min-height: 100vh;
-            background: radial-gradient(circle at 30% 10%, #0a0f1f, #03060c);
-            font-family: 'Segoe UI', 'Poppins', 'Courier New', monospace;
+            background: radial-gradient(circle at 30% 10%, #0a0f1f, #01040a);
+            font-family: 'Cairo', sans-serif;
             display: flex;
             justify-content: center;
             align-items: center;
             padding: 2rem;
-            position: relative;
             overflow-x: hidden;
         }
 
-        /* خلفية متحركة خيالية (موجات ضوئية + دوائر) */
+        /* خلفية متحركة خيالية */
         body::before {
             content: "";
             position: fixed;
             top: 0; left: 0; width: 100%; height: 100%;
             background: 
-                radial-gradient(circle at 20% 40%, rgba(0, 255, 255, 0.08) 0%, transparent 40%),
-                radial-gradient(circle at 80% 70%, rgba(255, 0, 255, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 20% 40%, rgba(0, 255, 255, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(255, 0, 200, 0.05) 0%, transparent 50%),
                 repeating-linear-gradient(45deg, rgba(0,255,100,0.02) 0px, rgba(0,255,100,0.02) 2px, transparent 2px, transparent 8px);
             pointer-events: none;
             z-index: 0;
-            animation: slowShift 22s infinite alternate;
+            animation: slowShift 25s infinite alternate;
         }
 
         @keyframes slowShift {
@@ -45,25 +46,23 @@
             100% { background-position: 100% 100%; }
         }
 
-        /* الحاوية المركزية الثابتة (تمنع الزوم والتشويه) */
+        /* الحاوية الرئيسية ثابتة */
         .cyber-core {
-            max-width: 1350px;
+            max-width: 1450px;
             width: 100%;
-            background: rgba(8, 12, 18, 0.65);
-            backdrop-filter: blur(14px);
-            border-radius: 64px;
-            border: 1px solid rgba(0, 230, 250, 0.5);
-            box-shadow: 0 30px 45px rgba(0,0,0,0.6), 0 0 28px rgba(0, 230, 200, 0.3);
+            background: rgba(5, 10, 20, 0.7);
+            backdrop-filter: blur(16px);
+            border-radius: 70px;
+            border: 1px solid rgba(0, 230, 250, 0.6);
+            box-shadow: 0 30px 50px rgba(0,0,0,0.7), 0 0 30px rgba(0, 230, 210, 0.4);
             overflow: hidden;
             position: relative;
             z-index: 2;
-            transition: all 0.3s ease;
-            transform: scale(1);
         }
 
-        /* الهيدر العصري */
+        /* الهيدر */
         .neon-header {
-            background: #03070fcc;
+            background: #03070fd9;
             padding: 1.2rem 2rem;
             border-bottom: 2px solid cyan;
             display: flex;
@@ -82,8 +81,8 @@
         }
 
         .avatar-frame {
-            width: 65px;
-            height: 65px;
+            width: 75px;
+            height: 75px;
             border-radius: 50%;
             background: linear-gradient(135deg, cyan, magenta);
             padding: 3px;
@@ -99,23 +98,23 @@
         }
 
         @keyframes glint {
-            0% { box-shadow: 0 0 0 0 rgba(0,255,255,0.4); }
-            70% { box-shadow: 0 0 0 10px rgba(0,255,200,0); }
+            0% { box-shadow: 0 0 0 0 rgba(0,255,255,0.5); }
+            70% { box-shadow: 0 0 0 12px rgba(0,255,200,0); }
             100% { box-shadow: 0 0 0 0 rgba(0,255,200,0); }
         }
 
         .name-glow {
-            font-size: 1.9rem;
-            font-weight: 800;
-            background: linear-gradient(120deg, #e0ffc0, #55ffaa);
+            font-size: 2rem;
+            font-weight: 900;
+            background: linear-gradient(120deg, #ffffcc, #88ffaa);
             -webkit-background-clip: text;
             background-clip: text;
             color: transparent;
-            text-shadow: 0 0 4px cyan;
+            text-shadow: 0 0 6px cyan;
             letter-spacing: 2px;
         }
 
-        /* أزرار السوشل ميديا بأيقونات فقط */
+        /* أيقونات التواصل */
         .icon-links {
             display: flex;
             gap: 25px;
@@ -124,12 +123,10 @@
             font-size: 2rem;
             color: #ddd;
             transition: 0.2s;
-            display: inline-block;
-            text-decoration: none;
         }
         .social-icon:hover {
             transform: translateY(-5px) scale(1.1);
-            filter: drop-shadow(0 0 6px cyan);
+            filter: drop-shadow(0 0 8px cyan);
         }
         .fa-facebook { color: #1877f2; }
         .fa-instagram { color: #e4405f; }
@@ -138,65 +135,91 @@
         .flex-sections {
             display: flex;
             flex-wrap: wrap;
-            gap: 28px;
+            gap: 30px;
             padding: 2rem 2rem 2rem;
         }
 
         .glass-panel {
-            flex: 1.2;
-            background: rgba(0, 0, 0, 0.45);
-            backdrop-filter: blur(8px);
-            border-radius: 38px;
+            flex: 1.4;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(12px);
+            border-radius: 44px;
             padding: 1.8rem;
-            border: 0.5px solid rgba(0, 255, 210, 0.4);
+            border: 0.5px solid rgba(0, 255, 210, 0.5);
             transition: all 0.3s;
             animation: fadeSlideUp 0.8s cubic-bezier(0.2, 0.9, 0.4, 1.1);
         }
 
-        .glass-panel:hover {
-            border-color: cyan;
-            box-shadow: 0 0 18px rgba(0,255,200,0.2);
-        }
-
         .request-area {
-            flex: 1.8;
-            background: rgba(0, 0, 0, 0.45);
-            backdrop-filter: blur(8px);
-            border-radius: 38px;
+            flex: 1.6;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(12px);
+            border-radius: 44px;
             padding: 1.8rem;
             border: 0.5px solid rgba(255, 80, 200, 0.5);
             animation: fadeSlideUp 0.9s ease-out;
         }
 
         @keyframes fadeSlideUp {
-            from { opacity: 0; transform: translateY(28px); }
+            from { opacity: 0; transform: translateY(30px); }
             to { opacity: 1; transform: translateY(0); }
         }
 
+        /* عنوان القسم */
         .section-title {
-            font-size: 1.7rem;
-            margin-bottom: 1.3rem;
-            border-left: 5px solid #00ffff;
-            padding-left: 1rem;
-            background: linear-gradient(145deg, #bbffbb, #aaffdd);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-left: 6px solid #0ff;
+            padding-left: 1.2rem;
+            background: linear-gradient(145deg, #e0ffee, #aaffdd);
             -webkit-background-clip: text;
             background-clip: text;
             color: transparent;
+            font-weight: 900;
+            letter-spacing: 0.5px;
         }
 
-        .service-badge {
-            background: #0a101a;
-            border-radius: 24px;
-            padding: 12px 18px;
-            margin: 18px 0;
-            font-family: monospace;
+        /* الخدمة الواحدة – تحسين وضوح الخط */
+        .service-entry {
+            background: #0a101ccc;
+            border-radius: 30px;
+            padding: 16px 20px;
+            margin: 20px 0;
+            border-left: 4px solid cyan;
+            transition: 0.2s;
             display: flex;
-            align-items: center;
-            gap: 12px;
-            border-left: 2px solid cyan;
+            align-items: flex-start;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+        .service-entry:hover {
+            background: #121d2ccc;
+            transform: scale(1.01);
+            border-left: 4px solid magenta;
+        }
+        .service-icon {
+            font-size: 2rem;
+            min-width: 50px;
+            text-align: center;
+        }
+        .service-text {
+            flex: 1;
+        }
+        .service-title {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #eafff5;
+            margin-bottom: 5px;
+            letter-spacing: 0.3px;
+        }
+        .service-desc {
+            font-size: 1rem;
+            color: #ccf2e6;
+            line-height: 1.5;
+            font-weight: 500;
         }
 
-        /* نموذج راقي */
+        /* نموذج الطلب */
         .input-line {
             width: 100%;
             background: #10161e;
@@ -204,11 +227,12 @@
             border-bottom: 2px solid #2c6b3f;
             padding: 14px;
             margin-bottom: 20px;
-            color: #eef5ff;
+            color: #f0f9ff;
             font-size: 1rem;
-            border-radius: 18px;
+            border-radius: 20px;
             outline: none;
-            transition: all 0.2s;
+            font-family: 'Cairo', sans-serif;
+            font-weight: 500;
         }
         .input-line:focus {
             border-bottom-color: cyan;
@@ -219,43 +243,55 @@
         .awesome-btn {
             background: linear-gradient(95deg, #0f2a2f, #021a1f);
             border: 1px solid #00d4ff;
-            color: #efefff;
+            color: #efffef;
             padding: 14px 20px;
             width: 100%;
             font-weight: bold;
-            border-radius: 44px;
+            border-radius: 48px;
             cursor: pointer;
             transition: 0.2s;
-            font-size: 1.15rem;
+            font-size: 1.1rem;
             display: flex;
             justify-content: center;
-            gap: 14px;
+            gap: 16px;
+            font-family: 'Cairo', sans-serif;
         }
 
         .awesome-btn:hover {
             background: #124f5a;
             border-color: white;
             box-shadow: 0 0 14px cyan;
-            letter-spacing: 0.5px;
         }
 
-        /* منع التمرير الأفقي مهما حدث */
-        body, .cyber-core {
-            overflow-x: hidden;
+        .download-btn {
+            background: linear-gradient(95deg, #1e3a2f, #0a2a1a);
+            border: 1px solid #76ff76;
+            text-decoration: none;
+            margin-bottom: 20px;
+        }
+        .download-btn:hover {
+            background: #2e6a3a;
+            border-color: #ccffcc;
+            box-shadow: 0 0 14px #b5ffb5;
         }
 
         footer {
             text-align: center;
-            padding: 1rem 1rem 1.5rem;
-            font-size: 0.7rem;
-            color: #6c8f8c;
+            padding: 1rem 1rem 2rem;
+            font-size: 0.85rem;
+            color: #8aa5a0;
         }
 
-        @media (max-width: 780px) {
-            .flex-sections {
-                flex-direction: column;
-            }
-            .name-glow { font-size: 1.4rem; }
+        hr {
+            border-color: #2f6b4a;
+            margin: 1.5rem 0;
+        }
+
+        @media (max-width: 850px) {
+            .flex-sections { flex-direction: column; }
+            .name-glow { font-size: 1.5rem; }
+            .section-title { font-size: 1.6rem; }
+            .service-title { font-size: 1.1rem; }
         }
     </style>
 </head>
@@ -264,8 +300,7 @@
     <div class="neon-header">
         <div class="profile-area">
             <div class="avatar-frame">
-                <!-- صورتك يجب ان تكون 9.jpg في نفس مجلد الموقع -->
-                <img src="9.jpg" alt="avatar" onerror="this.src='https://placehold.co/80x80?text=⚡'">
+                <img src="9.jpg" alt="avatar" onerror="this.src='https://placehold.co/85x85?text=⚡'">
             </div>
             <div class="name-glow">RABI3 PROF12</div>
         </div>
@@ -276,43 +311,54 @@
     </div>
 
     <div class="flex-sections">
-        <!-- العمود الأيسر: معلومات احترافية + أيقونات متحركة -->
+        <!-- القسم الأيسر: شرح طويل جداً (أكثر من 20 خدمة) -->
         <div class="glass-panel">
-            <div class="section-title"><i class="fas fa-user-secret"></i> VIP ACCESS</div>
-            <div class="service-badge">
-                <i class="fas fa-shield-alt" style="font-size: 1.8rem; color: cyan;"></i>
-                <span>🔒 حماية متقدمة</span>
-            </div>
-            <div class="service-badge">
-                <i class="fas fa-bolt" style="font-size: 1.8rem; color: gold;"></i>
-                <span>⚡ استجابة فورية</span>
-            </div>
-            <div class="service-badge">
-                <i class="fas fa-globe" style="font-size: 1.8rem; color: #22ffaa;"></i>
-                <span>🌍 خدمات عالمية (محاكاة)</span>
-            </div>
-            <div style="margin-top: 25px; font-style: italic; text-align: center; padding: 8px; border: 0.5px dashed cyan;">
-                📡 البوابة الرقمية المتكاملة
-            </div>
+            <div class="section-title"><i class="fas fa-cogs"></i> ماذا يقدم الموقع؟</div>
+            
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-shield-alt" style="color: cyan;"></i></div><div class="service-text"><div class="service-title">🛡️ حماية حسابات (استشاري)</div><div class="service-desc">تقديم استشارات أمنية وحماية ضد الاختراقات.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-download" style="color: gold;"></i></div><div class="service-text"><div class="service-title">📱 تطبيق RABI3 KL</div><div class="service-desc">إصدار حصري للتواصل السريع والمباشر، متجدد باستمرار.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-bolt" style="color: #22ffaa;"></i></div><div class="service-text"><div class="service-title">⚡ دعم فني 24/7</div><div class="service-desc">الرد على الاستفسارات عبر فيسبوك ماسنجر خلال دقائق.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-chart-line" style="color: #ffaa44;"></i></div><div class="service-text"><div class="service-title">📊 نصائح تقنية متقدمة</div><div class="service-desc">محتوى حصري لتحسين أداء الأجهزة وحمايتها.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-code-branch" style="color: #ff99cc;"></i></div><div class="service-text"><div class="service-title">🌐 استضافة كود وبرمجيات</div><div class="service-desc">رفع وتحميل برامج مخصصة، أدوات أتمتة، وأكواد مساعدة.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-user-secret" style="color: #c97eff;"></i></div><div class="service-text"><div class="service-title">🎭 فحص الثغرات (اختبار اختراق أخلاقي)</div><div class="service-desc">مسح تطبيقات الويب والأنظمة حسب الطلب والتقرير.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-database" style="color: #5dc9ff;"></i></div><div class="service-text"><div class="service-title">💾 استرجاع الملفات المحذوفة</div><div class="service-desc">محاولة استعادة البيانات في بعض الأنظمة (بشروط).</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-mobile-alt" style="color: #66ffb2;"></i></div><div class="service-text"><div class="service-title">⚙️ تعديل أداء الأندرويد</div><div class="service-desc">إعدادات مخصصة لتحسين سرعة الهواتف (بدون روت معقد).</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-lock" style="color: #ff8866;"></i></div><div class="service-text"><div class="service-title">🔒 تشفير محادثات</div><div class="service-desc">طرق آمنة للتواصل عبر التطبيقات المفضلة.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-robot" style="color: #88aaff;"></i></div><div class="service-text"><div class="service-title">🤖 أتمتة ذكية (بوتات)</div><div class="service-desc">بناء بسيط لسكريبتات أتمتة للمساعدة في المهام.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-shield-virus" style="color: #ffaa88;"></i></div><div class="service-text"><div class="service-title">🛡️ فحص الروابط المشبوهة</div><div class="service-desc">تحليل أولي للروابط المختصرة والمشبوهة.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-cloud-upload-alt" style="color: #66cccc;"></i></div><div class="service-text"><div class="service-title">📂 رفع مجاني للملفات</div><div class="service-desc">إمكانية طلب رفع ملفات مؤقتة لمساعدتك عبر الموقع.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-globe" style="color: #99ff99;"></i></div><div class="service-text"><div class="service-title">🌍 بوابتك الرقمية الشاملة</div><div class="service-desc">مركز خدمات تقنية بلمسات احترافية.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-brain" style="color: #ffbc6e;"></i></div><div class="service-text"><div class="service-title">🧠 الذكاء الاصطناعي التطبيقي</div><div class="service-desc">استشارات حول استخدام الذكاء الاصطناعي في المشاريع.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-vr-cardboard" style="color: #c9a0ff;"></i></div><div class="service-text"><div class="service-title">🎮 تجارب رقمية تفاعلية</div><div class="service-desc">ألعاب ويب صغيرة ومحاكيات (قريباً).</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-envelope" style="color: #ffae70;"></i></div><div class="service-text"><div class="service-title">📬 وساطة تسويقية</div><div class="service-desc">مساعدة في نشر الروابط والخدمات عبر الشبكات.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-handshake" style="color: #76d7ff;"></i></div><div class="service-text"><div class="service-title">🤝 شراكات تقنية</div><div class="service-desc">فرصة للتعاون مع مبرمجين ومصممين.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-newspaper" style="color: #ffaa88;"></i></div><div class="service-text"><div class="service-title">📰 أخبار الأمن السيبراني</div><div class="service-desc">متابعة التحديثات والثغرات الجديدة.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-qrcode" style="color: #b3b3ff;"></i></div><div class="service-text"><div class="service-title">📲 إنشاء رموز QR ديناميكية</div><div class="service-desc">توليد رموز QR لروابط أو نصوص.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-tachometer-alt" style="color: #f0a3ff;"></i></div><div class="service-text"><div class="service-title">⚡ تحسين سرعة الإنترنت</div><div class="service-desc">إعدادات DNS ومحولات لتحسين الاستجابة.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-wifi" style="color: #86ffc8;"></i></div><div class="service-text"><div class="service-title">🌐 إعدادات الشبكات المتقدمة</div><div class="service-desc">تهيئة الشبكات الافتراضية (VPN) بشكل مبسط.</div></div></div>
+            <div class="service-entry"><div class="service-icon"><i class="fas fa-crown" style="color: #ffd966;"></i></div><div class="service-text"><div class="service-title">👑 خدمات VIP</div><div class="service-desc">أولوية في الدعم والمزايا الحصرية (قريباً).</div></div></div>
         </div>
 
-        <!-- العمود الأيمن: نموذج يرسل للماسنجر حقيقي -->
+        <!-- القسم الأيمن: تحميل + نموذج طلب -->
         <div class="request-area">
-            <div class="section-title"><i class="fas fa-paper-plane"></i> طلب سريع</div>
-            <p style="margin-bottom: 1rem;">مراسلة فورية عبر فيسبوك ماسنجر</p>
+            <div class="section-title"><i class="fas fa-paper-plane"></i> طلب & تحميل</div>
+            <a href="https://www.mediafire.com/file/h64a8pru72c2o45/RABI3_KL_1.0.apk/file" target="_blank" class="awesome-btn download-btn" style="display: flex;">
+                <i class="fas fa-download"></i> تحميل تطبيق RABI3 KL (7.2 ميجا)
+            </a>
+            <p style="margin-bottom: 1rem; text-align: center; color: #b4f0e0;">📲 الإصدار الرسمي 1.0 – محدث 2026</p>
+            <hr>
+            <p style="margin-bottom: 1rem;">💬 للاستفسارات أو الطلبات، املأ النموذج:</p>
             <form id="magicForm">
-                <input type="text" id="fullName" class="input-line" placeholder="الاسم الكامل" required>
+                <input type="text" id="fullName" class="input-line" placeholder="الاسم الكامل *" required>
                 <input type="email" id="emailBox" class="input-line" placeholder="بريدك الإلكتروني (اختياري)">
-                <textarea id="requestDetails" class="input-line" rows="3" placeholder="تفاصيل الطلب ..." required></textarea>
+                <textarea id="requestDetails" class="input-line" rows="3" placeholder="اكتب طلبك أو استفسارك بالتفصيل ..." required></textarea>
                 <button type="submit" class="awesome-btn"><i class="fab fa-facebook-messenger"></i> إرسال عبر ماسنجر</button>
             </form>
-            <div style="text-align: center; margin-top: 1rem;">
-                <span style="color: #7ac8ff;">📩 يتم فتح محادثة مع RABI3 PROF12</span>
-            </div>
+            <div style="text-align: center; margin-top: 1rem;"><span style="color: #7ac8ff;">📩 سيتم فتح نافذة دردشة مباشرة مع RABI3 PROF12</span></div>
         </div>
     </div>
     <footer>
-        🔷 RABI3 PROF12 | Cyber Command 🔷
+        🔷 RABI3 PROF12 – الإمبراطورية السيبرانية – تكنولوجيا بلا حدود 🔷
     </footer>
 </div>
 
@@ -332,11 +378,11 @@
             const msg = msgField.value.trim();
 
             if (!name || !msg) {
-                alert("الرجاء كتابة الاسم و الطلب.");
+                alert("الرجاء إدخال الاسم والطلب.");
                 return;
             }
 
-            let finalText = `━━━━━━━ الطلب ━━━━━━━\n👤 المستخدم: ${name}\n`;
+            let finalText = `━━━━━━━ طلب جديد ━━━━━━━\n👤 المستخدم: ${name}\n`;
             if(email) finalText += `📧 البريد: ${email}\n`;
             finalText += `📋 المحتوى: ${msg}\n━━━━━━━━━━━━━━━━━━━━━`;
 
